@@ -155,7 +155,7 @@
 * **Overview:** Full-stack vacation rental marketplace featuring destination discovery, listing management, persistent reviews, and dynamic tax calculation.
 * **Tech Stack:** `Node.js` • `Express.js` • `MongoDB` • `Mongoose` • `Bootstrap` • `HTML5 / CSS3`
 * **Key Engineering:** Full CRUD operations with relational Mongoose schemas, session-based authentication, category filtering, and interactive tax-inclusive pricing toggles.
-* 🔗 **Live Demo:** [wanderlust-1upa.onrender.com](https://wanderlust-1upa.onrender.com/listings)
+* 🔗 **Live Demo:** [wanderlust-1upa.onrender.com](https://wanderlust-1upa.onrender.com/listings) &nbsp;|&nbsp; 🐙 **Source Code:** [h4rshgithub/Wander-Lust](https://github.com/h4rshgithub/Wander-Lust)
 
 ---
 
@@ -198,15 +198,15 @@
   <table>
     <tr>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=h4rshgithub&show_icons=true&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="Harsh's GitHub Stats" />
+        <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=h4rshgithub&show_icons=true&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="Harsh's GitHub Stats" />
       </td>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=h4rshgithub&hide=html&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&title_color=38BDF8" alt="Top Languages" />
+        <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=h4rshgithub&hide=html&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&title_color=38BDF8" alt="Top Languages" />
       </td>
     </tr>
   </table>
   <br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=h4rshgithub&custom_title=Harsh's%20GitHub%20Activity%20Graph&hide_border=true&bg_color=1a1b27&color=38BDF8&line=0284C7&point=38BDF8&area=true&title_color=38BDF8" alt="GitHub Activity Graph" />
+  <img src="https://ghchart.rshah.org/38bdf8/h4rshgithub" alt="Harsh's GitHub Contribution Chart" />
   <br><br>
   <a href="https://leetcode.com/u/harsh_singh_07/" target="_blank">
     <img src="https://leetcard.jacoblin.cool/harsh_singh_07?ext=heatmap&theme=dark" alt="LeetCode Stats" />
@@ -221,37 +221,25 @@
   <table>
     <tr>
       <td>
+        <a href="https://github.com/h4rshgithub/Wander-Lust">
+          <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=h4rshgithub&repo=Wander-Lust&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="Wander-Lust" />
+        </a>
+      </td>
+      <td>
+        <a href="https://github.com/h4rshgithub/CinePulse">
+          <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=h4rshgithub&repo=CinePulse&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="CinePulse" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/h4rshgithub/FlightRadar">
+          <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=h4rshgithub&repo=FlightRadar&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="FlightRadar" />
+        </a>
+      </td>
+      <td>
         <a href="https://github.com/h4rshgithub/DocSync-RealTime-Editor">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=h4rshgithub&repo=DocSync-RealTime-Editor&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="DocSync" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/h4rshgithub/diagnostic-booking-api">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=h4rshgithub&repo=diagnostic-booking-api&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="Diagnostic Booking API" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/h4rshgithub/razorpay-go-lambda">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=h4rshgithub&repo=razorpay-go-lambda&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="Razorpay Go Lambda" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/h4rshgithub/harsh-singh-portfolio">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=h4rshgithub&repo=harsh-singh-portfolio&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="Portfolio" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/h4rshgithub/task-manager">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=h4rshgithub&repo=task-manager&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="Task Manager" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/h4rshgithub/Project-final">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=h4rshgithub&repo=Project-final&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="Project Final" />
+          <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=h4rshgithub&repo=DocSync-RealTime-Editor&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="DocSync-RealTime-Editor" />
         </a>
       </td>
     </tr>
@@ -264,11 +252,7 @@
 
 <div align="center">
   <a href="https://open.spotify.com/playlist/2SlJHeyRt1aQJ40ZunGvke" target="_blank">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view.svg?uid=31hah4yq6es2tjearprp6ir2bmhi&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=true&bar_color=38bdf8&bar_color_cover=true" alt="Spotify Widget" />
-  </a>
-  <br><br>
-  <a href="https://open.spotify.com/playlist/2SlJHeyRt1aQJ40ZunGvke" target="_blank">
-    <img src="https://img.shields.io/badge/Listen_on_Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Listen on Spotify" />
+    <img src="https://img.shields.io/badge/Coding_Focus_Playlist-Listen_on_Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Listen on Spotify" />
   </a>
 </div>
 
