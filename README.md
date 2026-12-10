@@ -193,19 +193,10 @@
 <h2 align="center">📊 GitHub & LeetCode Analytics</h2>
 
 <div align="center">
+  <img src="./github-metrics.svg" alt="GitHub Metrics" />
+  <br><br>
   <img src="https://streak-stats.demolab.com/?user=h4rshgithub&theme=tokyonight&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
   <br><br>
-  <table>
-    <tr>
-      <td>
-        <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=h4rshgithub&show_icons=true&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="Harsh's GitHub Stats" />
-      </td>
-      <td>
-        <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=h4rshgithub&hide=html&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&title_color=38BDF8" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
-  <br>
   <img src="https://ghchart.rshah.org/38bdf8/h4rshgithub" alt="Harsh's GitHub Contribution Chart" />
   <br><br>
   <a href="https://leetcode.com/u/harsh_singh_07/" target="_blank">
@@ -220,27 +211,35 @@
 <div align="center">
   <table>
     <tr>
-      <td>
-        <a href="https://github.com/h4rshgithub/Wander-Lust">
-          <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=h4rshgithub&repo=Wander-Lust&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="Wander-Lust" />
-        </a>
+      <td width="50%" valign="top">
+        <a href="https://github.com/h4rshgithub/Wander-Lust"><b>🌍 Wander-Lust</b></a><br>
+        <sub>A full-stack hotel & vacation rental management web application.</sub><br><br>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/github/stars/h4rshgithub/Wander-Lust?style=flat-square&color=38BDF8" alt="Stars" />
+        <img src="https://img.shields.io/github/forks/h4rshgithub/Wander-Lust?style=flat-square&color=38BDF8" alt="Forks" />
       </td>
-      <td>
-        <a href="https://github.com/h4rshgithub/CinePulse">
-          <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=h4rshgithub&repo=CinePulse&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="CinePulse" />
-        </a>
+      <td width="50%" valign="top">
+        <a href="https://github.com/h4rshgithub/CinePulse"><b>🎬 CinePulse</b></a><br>
+        <sub>Movie & entertainment discovery backend/application built in Java.</sub><br><br>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+        <img src="https://img.shields.io/github/stars/h4rshgithub/CinePulse?style=flat-square&color=38BDF8" alt="Stars" />
+        <img src="https://img.shields.io/github/forks/h4rshgithub/CinePulse?style=flat-square&color=38BDF8" alt="Forks" />
       </td>
     </tr>
     <tr>
-      <td>
-        <a href="https://github.com/h4rshgithub/FlightRadar">
-          <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=h4rshgithub&repo=FlightRadar&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="FlightRadar" />
-        </a>
+      <td width="50%" valign="top">
+        <a href="https://github.com/h4rshgithub/FlightRadar"><b>✈️ FlightRadar</b></a><br>
+        <sub>Flight tracking and aviation data service engineered in Java.</sub><br><br>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+        <img src="https://img.shields.io/github/stars/h4rshgithub/FlightRadar?style=flat-square&color=38BDF8" alt="Stars" />
+        <img src="https://img.shields.io/github/forks/h4rshgithub/FlightRadar?style=flat-square&color=38BDF8" alt="Forks" />
       </td>
-      <td>
-        <a href="https://github.com/h4rshgithub/DocSync-RealTime-Editor">
-          <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=h4rshgithub&repo=DocSync-RealTime-Editor&theme=tokyonight&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="DocSync-RealTime-Editor" />
-        </a>
+      <td width="50%" valign="top">
+        <a href="https://github.com/h4rshgithub/DocSync-RealTime-Editor"><b>📄 DocSync-RealTime-Editor</b></a><br>
+        <sub>Real-time collaborative document editor powered by WebSockets & Firebase.</sub><br><br>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/github/stars/h4rshgithub/DocSync-RealTime-Editor?style=flat-square&color=38BDF8" alt="Stars" />
+        <img src="https://img.shields.io/github/forks/h4rshgithub/DocSync-RealTime-Editor?style=flat-square&color=38BDF8" alt="Forks" />
       </td>
     </tr>
   </table>
